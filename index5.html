@@ -1,0 +1,182 @@
+<!-- primeiro o DOCTYPE e o html lang-->
+
+<!DOCTYPE html>
+<html lang="pt_BR">
+
+
+<!-- depois o head com o meta charset e o title-->
+<head>
+    <meta charset="UTF-8">
+    <title> Teste de título</title>
+</head>
+
+<!--
+Diferença entre o TITLE do head e o H1 do body:
+
+1) o TITLE do head é como se fosse o nome da página, aquele trecho de texto
+que vai aparecer na guia do navegador
+
+2) o H1 que fica no header (que por sua vez fica dentro do body) é o TÍTULO da página
+num sentido mais literal, ou seja, o texto grande de texto que vai aparecer
+bem no topo da página. às vezes podem ser iguais, mas não é regra
+
+-->
+
+
+<!-- Diferença entre o HEAD e o HEADER:
+ 1)o HEAD vem antes do body, e possui o metacharset e o título da página
+ 2) o HEADER vem no início do body, possui o título da página.
+ -->
+
+ <!-- 
+ aí começa o body. representa o corpo da página
+ 
+-->
+
+
+
+<body>
+
+<!-- 
+Começamos o body fazendo nosso header que possui o título principal da pagina.
+E em seguida usamos um <p> para fazer um subtítulo, ou descrição do título.
+Acredito que <p> simplesmente significa parágrafo aqui,.
+
+-->
+        <header>
+            <h1>título h1</h1>
+            <p>
+                p do Header
+            </p>    
+        </header>
+
+
+        <!--
+        o NAV representa seções de navegação da página, no formato de links internos por enquanto.
+
+        coisas que não sei: o que é o "a", o que é o "href", apesar que o "ref" certamente significa "referência"
+
+        daí depois do igual, usamos hashtag e texto com caracteres simples para definir a id da seção
+
+
+        -->
+    <nav>
+        <a href="#Sobre">Sobre</a>
+        <a href="#tabela">Tabela</a>
+        <a href="#inscricao">Inscrição</a>
+    </nav>
+
+<!-- Agora sim, depois do nosso nav, temos o MAIN, que representa o conteúdo principal da página-->
+
+
+    <main>
+
+        <section id="Sobre">
+            <h2>Sobre</h2>
+
+           
+               <h3>O sobre que realmente funciona</h3>
+              <p>
+                Uma conversa sobre os principais Sobres para a criação de Sobres claros, accesíveis e fáceis de utilizar.
+              </p>
+
+
+              <p>
+                <strong>Palestrante:</strong> Wagnelles Barbosa
+              </p>
+   
+        </section>
+
+
+        <section id="tabelas">
+
+            <!--TABLE representa a tabela em si-->
+            <table>
+                <!-- CAPTION é uma descrição da tabela-->
+                <caption>CAPTION, tipo uma descrição da tabela</caption>
+
+                <!-- THEAD agrupa o cabeçalho. o que é cabeçalho?
+                    agora me dei conta que THEAD é tipo TABLE HEAD. oohhhh!-->
+                <thead>
+                    <tr> <!--tr significa TABLE ROW, ou seja, uma linha.-->
+                        <th scope="col">th1 do thead</th> <!-- TH significa uma célula do cabeçalho-->
+                        <th scope="col">th2 do thead</th>
+                        <th scope="col">th3 do thead</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>08:30</td>
+                        <td>Credenciamento</td>
+                        <td>célula linha 1</td>
+                    </tr>
+
+                    <tr>
+                        <td>celula linha 2</td>
+                        <td>celula linha 2</td>
+                        <td>celula linha 2</td>                
+                    </tr>
+                    
+                </tbody>
+
+            </table>
+    
+        </section>
+
+
+
+        <section id="inscricao">
+            <h2>Inscrição</h2>
+
+            <p>
+                Preencha os dados abaixo para realizar sua inscrição.
+            </p>
+
+
+            <form>
+
+                <p>
+                    <label for="nome">Nome:</label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        required
+                    >
+                </p>
+
+                
+
+            </form>
+
+
+
+
+
+        </section>
+
+
+        
+
+
+    </main>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+</html>
